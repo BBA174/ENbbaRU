@@ -1,0 +1,24 @@
+2026-03-01 01:20:05 | INFO | root | Logging configured: console + bot.log
+2026-03-01 01:20:06 | INFO | __main__ | Starting bot: source=-1002279899269 target=-1003608093392
+2026-03-01 01:20:06 | INFO | aiogram.dispatcher | Start polling
+2026-03-01 01:20:09 | INFO | aiogram.dispatcher | Run polling for bot @bbaRU174ENbot id=8781670431 - 'RU EN trading'
+2026-03-01 01:20:24 | INFO | database | Database connected: processed_messages.db
+2026-03-01 01:20:24 | INFO | handlers.channel | Forwarded text post: message_id=378 -> target
+2026-03-01 01:20:25 | INFO | aiogram.event | Update id=479562180 is handled. Duration 737 ms by bot id=8781670431
+2026-03-01 01:20:32 | INFO | handlers.channel | Forwarded text post: message_id=379 -> target
+2026-03-01 01:20:32 | INFO | aiogram.event | Update id=479562181 is handled. Duration 578 ms by bot id=8781670431
+2026-03-01 01:20:39 | INFO | handlers.channel | Forwarded text post: message_id=380 -> target
+2026-03-01 01:20:39 | INFO | aiogram.event | Update id=479562182 is handled. Duration 740 ms by bot id=8781670431
+2026-03-01 01:21:13 | INFO | aiogram.event | Update id=479562183 is handled. Duration 0 ms by bot id=8781670431
+2026-03-01 01:21:22 | INFO | handlers.channel | Forwarded photo post: message_id=382 -> target
+2026-03-01 01:21:22 | INFO | aiogram.event | Update id=479562184 is handled. Duration 88 ms by bot id=8781670431
+2026-03-01 01:21:41 | INFO | handlers.channel | Forwarded text post: message_id=383 -> target
+2026-03-01 01:21:41 | INFO | aiogram.event | Update id=479562185 is handled. Duration 583 ms by bot id=8781670431
+2026-03-01 01:21:49 | INFO | handlers.channel | Forwarded text post: message_id=384 -> target
+2026-03-01 01:21:49 | INFO | aiogram.event | Update id=479562186 is handled. Duration 635 ms by bot id=8781670431
+2026-03-01 01:22:46 | INFO | aiogram.dispatcher | Polling stopped
+2026-03-01 01:22:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-01 01:22:46 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8781670431)
+2026-03-01 01:22:46 | INFO | database | Database connection closed.
+2026-03-01 01:22:46 | INFO | __main__ | Bot stopped.
+2026-03-01 01:22:46 | INFO | aiogram.dispatcher | Polling stopped for bot @bbaRU174ENbot id=8781670431 - 'RU EN trading'
